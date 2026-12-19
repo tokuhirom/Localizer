@@ -1,4 +1,4 @@
-[![Build Status](https://travis-ci.org/tokuhirom/Localizer.svg?branch=master)](https://travis-ci.org/tokuhirom/Localizer)
+[![Actions Status](https://github.com/tokuhirom/Localizer/actions/workflows/test.yml/badge.svg)](https://github.com/tokuhirom/Localizer/actions)
 # NAME
 
 Localizer - Yet another framework for localization

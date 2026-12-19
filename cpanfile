@@ -1,4 +1,4 @@
-requires 'perl', '5.010001';
+requires 'perl', '5.024';
 requires 'Class::Accessor::Lite', '0.05';
 
 on 'test' => sub {
@@ -9,4 +9,8 @@ on 'test' => sub {
 
 on develop => sub {
     requires 'Test::Perl::Critic';
+};
+
+on configure => sub {
+    requires 'Module::Build::Tiny', '0.035';
 };
