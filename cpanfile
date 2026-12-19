@@ -10,3 +10,7 @@ on 'test' => sub {
 on develop => sub {
     requires 'Test::Perl::Critic';
 };
+
+on configure => sub {
+    requires 'Module::Build::Tiny', '0.035';
+};
